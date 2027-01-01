@@ -1,8 +1,8 @@
 # WOTE_VortexExtension
 
-![WOTE_VortexExtension](https://raw.githubusercontent.com/tpnx/WOTE_VortexExtension/main/docs/banner.jpg)
+![WOTE_VortexExtension](https://raw.githubusercontent.com/tpnx-mods/WOTE_VortexExtension/main/docs/banner.jpg)
 
-**[Download on Nexus Mods](https://www.nexusmods.com/site/mods/2684)** · [GitHub releases](https://github.com/tpnx/WOTE_VortexExtension/releases/latest) · [More mods by tpnx](https://www.nexusmods.com/profile/tpnx)
+**[Download on Nexus Mods](https://www.nexusmods.com/site/mods/2684)** · [GitHub releases](https://github.com/tpnx-mods/WOTE_VortexExtension/releases/latest) · [More mods by tpnx](https://www.nexusmods.com/profile/tpnx)
 
 [Vortex](https://www.nexusmods.com/about/vortex/) support for **Wielders of the Essence**: Vortex finds the game, installs BepInEx and manages your BepInEx mods.
 
@@ -27,7 +27,7 @@ In Vortex, open **Games**, search for "Wielders of the Essence" and click **Mana
 
 ### Manual
 
-Download `WOTE_VortexExtension-<version>.zip` from the [latest release](https://github.com/tpnx/WOTE_VortexExtension/releases/latest) and drop it onto the drop zone under **Extensions** in Vortex. Restart Vortex afterwards.
+Download `WOTE_VortexExtension-<version>.zip` from the [latest release](https://github.com/tpnx-mods/WOTE_VortexExtension/releases/latest) and drop it onto the drop zone under **Extensions** in Vortex. Restart Vortex afterwards.
 
 ## How it works
 
